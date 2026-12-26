@@ -1,5 +1,18 @@
 # DNX Styler (`v3.17` / UI `v6.28`)
 
+<!-- DNX-INTEGRATION-UPDATE -->
+## Aktueller Integrationsstand
+
+Gemeinsame Fensterdarstellung, Receiver-Minimierung, SQ-Einerschritte, Decoderfenster, Meldungsdarstellung und Integrationsabhängigkeiten.
+
+- [Änderungen, Funktionsstatus und bekannte offene Fehler](docs/INTEGRATION-UPDATE.md)
+- [Integration, Abhängigkeiten und öffentliche Platzhalter](docs/INTEGRATION-SETUP.md)
+- [Vollständige öffentliche Hilfeübersicht](https://github.com/KanotixPinguin/OWRXP-DNX/blob/main/docs/HELP-OVERVIEW.md)
+
+**Integrationsquellen, kein neues universelles Standalone-Release.** Bestehende Installer und Release-Tags bleiben getrennt. Keine privaten Geräte-/Kontodaten und keine automatische Receiver-/Dienstaktivierung.
+<!-- /DNX-INTEGRATION-UPDATE -->
+
+
 <!-- DNX-DISCLAIMER-START -->
 > **Wichtiger Hinweis / Vollständige Distanzierung (Hobby-Mod-Mode)**
 >
